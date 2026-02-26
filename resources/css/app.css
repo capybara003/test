@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/**
+ * Login page: gradient button (Figma) and form focus
+ */
+.btn-login-gradient {
+    background: linear-gradient(90deg, #facc15 0%, #f97316 100%) !important;
+    color: #ffffff !important;
+    font-weight: 700;
+    border: none !important;
+}
+.btn-login-gradient:hover {
+    background: linear-gradient(90deg, #eab308 0%, #ea580c 100%) !important;
+    color: #ffffff !important;
+}
+.login-form input:focus {
+    border-color: rgb(251 191 36);
+    box-shadow: 0 0 0 2px rgb(251 191 36 / 0.5);
+    outline: none;
+}
+.iframe-report{
+    width: 120vw; 
+    height: 100%;
+    transform: scale(1.55) translateX(-27vw);
+    transform-origin: top left;
+    border: none;
+}
